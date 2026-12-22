@@ -118,3 +118,4 @@ fieldset label{display:flex;gap:10px;align-items:center;min-height:36px;color:va
 #gate{max-width:760px;margin:0;margin-inline:auto}#gate[hidden]{display:none}#gate>*+*{margin-top:16px}#gate ol{padding-left:24px;display:grid;gap:10px}
 #gate a,footer a{color:inherit}#gform{padding:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 10px}#gform label{grid-column:1/-1;font-weight:700}#gerr{color:var(--bad);font-weight:700}#gerr[hidden]{display:none}
 footer{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;border-top:1px solid var(--line)}footer .hint{margin:0}#msg button{margin-left:10px}
+.side{display:flex;gap:12px;align-items:center}#lang,#next b{flex:none}
